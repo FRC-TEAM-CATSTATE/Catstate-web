@@ -27,14 +27,14 @@ export default function Contact() {
               <Mail size={20} className="text-steel mt-1" />
               <div>
                 <h3 className="font-heading font-semibold">Email</h3>
-                <p className="text-ink/70 text-sm">team@catstate.example</p>
+                <p className="text-ink/70 text-sm">mechaduckfrc12364@gmail.com</p>
               </div>
             </motion.div>
             <motion.div variants={fadeUp} className="flex items-start gap-3">
               <MapPin size={20} className="text-steel mt-1" />
               <div>
                 <h3 className="font-heading font-semibold">Location</h3>
-                <p className="text-ink/70 text-sm">Izmir, Turkey — FRC Regionals</p>
+                <p className="text-ink/70 text-sm">NEW DELHI, INDIA</p>
               </div>
             </motion.div>
           </motion.div>

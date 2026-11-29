@@ -45,7 +45,10 @@ body {
 .tex-concrete { background-image: url("/textures/mirco concrete.jpg"); background-size: cover; background-position: center; }
 .tex-grid-dark { background-image: url("/textures/dark bg grid.jpg"); background-size: cover; background-position: center; }
 .tex-drafting { background-image: url("/textures/industrial drafting paper.jpg"); background-size: cover; background-position: center; }
+.tex-carbon { background-image: url("/textures/carbon fibre.jpg"); background-size: cover; background-position: center; }
 .tex-grid { background-image: url("/textures/grid.png"); background-size: cover; background-position: center; }
+.tex-workshop { background-image: url("/assets/Cinematic Robot Workshop Build.png"); background-size: cover; background-position: center; }
+.tex-team { background-image: url("/team-photo.jpeg"); background-size: cover; background-position: center; }
 
 
 h1, h2, h3, h4, h5, h6 {

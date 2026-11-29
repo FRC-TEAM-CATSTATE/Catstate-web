@@ -46,7 +46,7 @@ export default function Footer() {
         <div>
           <h4 className="font-heading font-semibold mb-3 text-ice">Contact</h4>
           <p className="text-sm text-paper/70">Izmir Regionals — FRC</p>
-          <p className="text-sm text-paper/70 mt-1">Mechaducks → CATSTATE</p>
+          <p className="text-sm text-paper/70 mt-1">CATSTATE — Team 12364</p>
         </div>
       </div>
       <div className="border-t border-steel/30">
